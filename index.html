@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Subham Pramanik — Polytechnic Engineering Student, aspiring web developer and Bengali AI language contributor.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Subham Pramanik | Personal Portfolio</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#121a2d;--text:#edf2ff;--muted:#aab5cc;--line:rgba(255,255,255,.1);--accent:#8b9cff;--accent2:#5eead4}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1d2850 0,transparent 38%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,90%);margin:auto}.nav{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.navin{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--accent2)}.links{display:flex;gap:24px;color:var(--muted);font-size:.92rem}.links a:hover{color:var(--text)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 12px;border-radius:10px}
+    .hero{padding:105px 0 82px;display:grid;grid-template-columns:1.4fr .8fr;gap:50px;align-items:center}.eyebrow{color:var(--accent2);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.7rem,7vw,5.2rem);line-height:1.04;letter-spacing:-2px;margin:16px 0}.hero h1 span{background:linear-gradient(100deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:1.12rem;color:var(--muted);max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:12px 19px;border-radius:12px;font-weight:700;background:linear-gradient(100deg,#8797ff,#5eead4);color:#09111e}.btn.alt{background:transparent;color:var(--text);border:1px solid var(--line)}.hero-card{border:1px solid var(--line);background:linear-gradient(145deg,rgba(139,156,255,.14),rgba(94,234,212,.06));border-radius:24px;padding:28px;box-shadow:0 25px 80px rgba(0,0,0,.2)}.monogram{width:90px;height:90px;border-radius:24px;display:grid;place-items:center;font-size:2.3rem;font-weight:900;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#09111e;margin-bottom:20px}.hero-card p{color:var(--muted);margin-bottom:0}.mini{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.pill{border:1px solid var(--line);border-radius:999px;padding:6px 11px;color:var(--muted);font-size:.82rem}
+    section{padding:66px 0;border-top:1px solid var(--line)}.section-tag{color:var(--accent2);text-transform:uppercase;letter-spacing:2px;font-size:.75rem;font-weight:800}.section-title{font-size:2rem;letter-spacing:-.7px;margin:8px 0 24px}.about{max-width:790px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{background:rgba(18,26,45,.8);border:1px solid var(--line);border-radius:18px;padding:23px}.card h3{margin:0 0 8px}.card p{color:var(--muted);margin:0}.skills{display:flex;flex-wrap:wrap;gap:10px}.skill{padding:10px 14px;background:var(--panel);border:1px solid var(--line);border-radius:11px;color:#dbe4ff}.meta{font-size:.86rem;color:var(--accent2);font-weight:700;margin-bottom:7px}.timeline{border-left:1px solid rgba(139,156,255,.5);padding-left:22px;margin-left:7px}.timeline .card{margin-bottom:14px}.contactbox{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:linear-gradient(110deg,rgba(139,156,255,.16),rgba(94,234,212,.08));border:1px solid var(--line);padding:28px;border-radius:20px}.contactbox p{color:var(--muted);margin:5px 0 0}.footer{padding:28px 0;color:var(--muted);font-size:.86rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:75px 0 60px;gap:30px}.links{display:none;position:absolute;top:70px;left:0;right:0;padding:18px 5%;background:#10182a;flex-direction:column;gap:14px;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.grid{grid-template-columns:1fr}.hero h1{letter-spacing:-1.3px}}
+  </style>
+</head>
+<body>
+  <header class="nav"><div class="wrap navin">
+    <a class="brand" href="#home">SUBHAM<span>.</span></a>
+    <nav class="links" id="navlinks"><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+    <button class="menu" id="menu" aria-label="Toggle navigation">Menu</button>
+  </div></header>
+  <main>
+    <div class="wrap hero" id="home">
+      <div>
+        <div class="eyebrow">Welcome to my portfolio</div>
+        <h1>Hi, I'm <span>Subham Pramanik.</span></h1>
+        <p class="lead">A Polytechnic Engineering student exploring web development, data work and AI language projects. I enjoy learning practical skills and turning ideas into useful digital experiences.</p>
+        <div class="actions"><a class="btn" href="#projects">Explore my work</a><a class="btn alt" href="#contact">Get in touch</a></div>
+      </div>
+      <aside class="hero-card">
+        <div class="monogram">SP</div>
+        <div class="eyebrow">A little about me</div>
+        <h2>Learning. Building. Improving.</h2>
+        <p>Based in West Bengal, India. Interested in technology, spreadsheet-based data work, and Bengali language AI contributions.</p>
+        <div class="mini"><span class="pill">Engineering Student</span><span class="pill">Aspiring Web Developer</span><span class="pill">Bengali Contributor</span></div>
+      </aside>
+    </div>
+
+    <section id="about"><div class="wrap">
+      <div class="section-tag">01 / About</div><h2 class="section-title">About Me</h2>
+      <p class="about">I'm Subham Pramanik, a student at AJC Bose Polytechnic, pursuing a diploma in Electronics & Telecommunication Engineering (ETCE). Alongside my studies, I'm developing skills in web technologies and spreadsheet-based data tasks. I have also explored AI data and language projects where Bengali language understanding and accurate transcription matter. I believe in continuous learning, clear communication and building a strong practical portfolio.</p>
+    </div></section>
+
+    <section id="education"><div class="wrap">
+      <div class="section-tag">02 / Education</div><h2 class="section-title">Education</h2>
+      <div class="timeline">
+        <article class="card"><div class="meta">Current</div><h3>Diploma in Electronics & Telecommunication Engineering</h3><p>AJC Bose Polytechnic · West Bengal, India</p></article>
+        <article class="card"><div class="meta">Completed</div><h3>Higher Secondary Education</h3><p>C.P.M.V. · West Bengal, India</p></article>
+      </div>
+    </div></section>
+
+    <section id="skills"><div class="wrap">
+      <div class="section-tag">03 / Skills & Interests</div><h2 class="section-title">What I'm learning and working with</h2>
+      <div class="skills">
+        <span class="skill">Microsoft Excel</span><span class="skill">Data Cleaning</span><span class="skill">Dashboards</span><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span><span class="skill">AI Data Tasks</span><span class="skill">Bengali Language</span><span class="skill">Hindi</span><span class="skill">Communication</span>
+      </div>
+      <p class="about">This list reflects my current skills and learning interests. I'll update it as I complete more projects.</p>
+    </div></section>
+
+    <section id="projects"><div class="wrap">
+      <div class="section-tag">04 / Projects</div><h2 class="section-title">Selected Work & Initiatives</h2>
+      <div class="grid">
+        <article class="card"><div class="meta">Creative small business</div><h3>Pretty Blooms</h3><p>A handmade accessories and gifts initiative focused on creative products such as pipe-cleaner flowers, bouquets, keyrings and customised gifts.</p></article>
+        <article class="card"><div class="meta">Personal project</div><h3>Personal Portfolio Website</h3><p>This responsive website introduces my background, skills, interests and work. Built with HTML, CSS and JavaScript.</p></article>
+        <article class="card"><div class="meta">Learning focus</div><h3>Spreadsheet & Data Practice</h3><p>Developing practical skills in Excel, data organisation, cleaning and dashboard-style presentation.</p></article>
+        <article class="card"><div class="meta">Language & AI contribution</div><h3>Bengali Language Tasks</h3><p>Exploring AI data projects involving Bengali language content, transcription quality and language evaluation.</p></article>
+      </div>
+    </div></section>
+
+    <section id="contact"><div class="wrap">
+      <div class="section-tag">05 / Contact</div><h2 class="section-title">Let's connect</h2>
+      <div class="contactbox"><div><h3>Have a project or opportunity?</h3><p>I'm open to learning, collaboration and entry-level opportunities.</p></div>
+        <div class="actions"><a class="btn alt" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a><a class="btn alt" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a></div>
+      </div>
+      <p class="about">Contact links are general placeholders for now. Replace them with your actual profile URLs before sharing this website.</p>
+    </div></section>
+  </main>
+  <footer class="wrap footer"><span>© <span id="year"></span> Subham Pramanik</span><span>Designed with curiosity and a love for learning.</span></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menu = document.getElementById('menu');
+    const links = document.getElementById('navlinks');
+    menu.addEventListener('click', () => links.classList.toggle('open'));
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+  </script>
+</body>
+</html>
